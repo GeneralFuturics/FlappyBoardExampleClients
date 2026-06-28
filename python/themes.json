@@ -1,0 +1,37 @@
+[
+  {
+    "name": "Dark",
+    "description": "Near-black board, dark gray flaps, warm cream text",
+    "board_color": "#1E1E1E",
+    "flap_color": "#0D0D0D",
+    "default_font_color": "#FFF2CC"
+  },
+  {
+    "name": "Airport White",
+    "description": "Dark charcoal frame, off-white flaps, near-black text",
+    "board_color": "#2B2B2B",
+    "flap_color": "#F0EEE9",
+    "default_font_color": "#111111"
+  },
+  {
+    "name": "Ivory Minimal",
+    "description": "Warm taupe frame, ivory flaps, dark brown text",
+    "board_color": "#C8BFB0",
+    "flap_color": "#FAF7F0",
+    "default_font_color": "#2C1F0E"
+  },
+  {
+    "name": "Stark Modern",
+    "description": "Medium gray frame, pure white flaps, near-black text",
+    "board_color": "#9E9E9E",
+    "flap_color": "#FFFFFF",
+    "default_font_color": "#1A1A1A"
+  },
+  {
+    "name": "Slate Blue",
+    "description": "Steel blue frame, pale blue-white flaps, dark navy text",
+    "board_color": "#4A5A6B",
+    "flap_color": "#E8EDF2",
+    "default_font_color": "#0D1B2A"
+  }
+]
